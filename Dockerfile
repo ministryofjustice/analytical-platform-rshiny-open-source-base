@@ -43,7 +43,6 @@ RUN apt-get update -y && \
   linux-libc-dev \
   gdal-bin \
   git \
-  libssl-dev \
   libsqlite3-dev \
   python3-boto \
   xtail \
@@ -58,7 +57,21 @@ RUN apt-get update -y && \
   libc6-dev=2.39-0ubuntu8.12 \
   locales=2.39-0ubuntu8.12 \
   apt=2.8.4ubuntu0.1 \
-  libapt-pkg6.0t64=2.8.4ubuntu0.1
+  libapt-pkg6.0t64=2.8.4ubuntu0.1 \
+  libgssapi-krb5-2=1.20.1-6ubuntu2.12 \
+  libk5crypto3=1.20.1-6ubuntu2.12 \
+  libkrb5-3=1.20.1-6ubuntu2.12 \
+  libkrb5support0=1.20.1-6ubuntu2.12 \
+  libelf1t64=0.190-1.1ubuntu0.2 \
+  libxi6=2:1.8.1-1ubuntu0.1 \
+  binutils=2.42-4ubuntu2.11 \
+  binutils-common=2.42-4ubuntu2.11 \
+  binutils-x86-64-linux-gnu=2.42-4ubuntu2.11 \
+  libbinutils=2.42-4ubuntu2.11 \
+  libctf-nobfd0=2.42-4ubuntu2.11 \
+  libctf0=2.42-4ubuntu2.11 \
+  libgprofng0=2.42-4ubuntu2.11 \
+  libsframe1=2.42-4ubuntu2.11
 
 
 # APT Cleanup
