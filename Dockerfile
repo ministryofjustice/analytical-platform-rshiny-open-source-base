@@ -71,7 +71,10 @@ RUN apt-get update -y && \
   libctf-nobfd0=2.42-4ubuntu2.11 \
   libctf0=2.42-4ubuntu2.11 \
   libgprofng0=2.42-4ubuntu2.11 \
-  libsframe1=2.42-4ubuntu2.11
+  libsframe1=2.42-4ubuntu2.11 \
+  libsasl2-2=2.1.28+dfsg1-5ubuntu3.2 \
+  libsasl2-modules-db=2.1.28+dfsg1-5ubuntu3.2
+
 
 
 # APT Cleanup
