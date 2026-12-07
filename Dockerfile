@@ -2,7 +2,7 @@
 # checkov:skip=CKV_DOCKER_3:"Ensure that a user for the container has been created"
 # hadolint global ignore=DL3008
 
-FROM docker.io/rocker/r-ver:4.6.1@sha256:bafb3b9a72791eeeb810f0bc0472e74c7f4939b20b46c96cb7ebc6838b6a25ef
+FROM docker.io/rocker/r-ver:4.6.1@sha256:780bc87219250a6dfffef6c812999731986fd94d8d5f7e572d1157c923d1b4bb
 
 ARG shinyserver=1.5.24.1035
 ENV SHINY_SERVER_VERSION=${shinyserver}
@@ -90,8 +90,9 @@ RUN sed -i "s/'referer'/'referer', 'cookie', 'user_email'/" /opt/shiny-server/no
 
 # Bump vulnerable websocket-driver, then remove bundled npm (cross-spawn/tar findings)
 RUN cd /opt/shiny-server \
-  && PATH=/opt/shiny-server/ext/node/bin:$PATH \
-     npm install --no-save --no-audit --no-fund --ignore-scripts websocket-driver@^0.8.3 \
+  && export PATH=/opt/shiny-server/ext/node/bin:$PATH \
+  && NPM_CLI=/opt/shiny-server/ext/node/lib/node_modules/npm/bin/npm-cli.js \
+  && node "$NPM_CLI" install --no-save --no-audit --no-fund --ignore-scripts websocket-driver@^0.8.3 \
   && rm -rf /opt/shiny-server/ext/node/lib/node_modules/npm \
             /opt/shiny-server/ext/node/bin/npm /opt/shiny-server/ext/node/bin/npx
 # Shiny runs as 'shiny' user, adjust app directory permissions
