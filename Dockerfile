@@ -88,13 +88,15 @@ COPY gather_env_vars.py .
 RUN sed -i 's/createWebSocketClient(pathInfo)/createWebSocketClient(pathInfo, conn.headers)/' /opt/shiny-server/lib/proxy/sockjs.js
 RUN sed -i "s/'referer'/'referer', 'cookie', 'user_email'/" /opt/shiny-server/node_modules/sockjs/lib/transport.js
 
-# Bump vulnerable websocket-driver, then remove bundled npm (cross-spawn/tar findings)
+# Bump vulnerable websocket-driver/serialize-javascript (removing nested copies), then remove bundled npm (cross-spawn/tar findings)
 RUN NODE_DIR=/opt/shiny-server/ext/node \
   && PATH="${NODE_DIR}/bin:${PATH}" "${NODE_DIR}/bin/node" \
        "${NODE_DIR}/lib/node_modules/npm/bin/npm-cli.js" install \
        --prefix /opt/shiny-server \
        --no-save --no-audit --no-fund --ignore-scripts \
-       websocket-driver@^0.8.3 \
+       websocket-driver@^0.8.3 serialize-javascript@^7.0.3 \
+  && find /opt/shiny-server/node_modules/*/node_modules -maxdepth 1 -type d \
+       \( -name websocket-driver -o -name serialize-javascript \) -exec rm -rf {} + \
   && rm -rf "${NODE_DIR}/lib/node_modules/npm" \
             "${NODE_DIR}/bin/npm" "${NODE_DIR}/bin/npx"
 
