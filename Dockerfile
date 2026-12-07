@@ -88,6 +88,12 @@ COPY gather_env_vars.py .
 RUN sed -i 's/createWebSocketClient(pathInfo)/createWebSocketClient(pathInfo, conn.headers)/' /opt/shiny-server/lib/proxy/sockjs.js
 RUN sed -i "s/'referer'/'referer', 'cookie', 'user_email'/" /opt/shiny-server/node_modules/sockjs/lib/transport.js
 
+# Bump vulnerable websocket-driver, then remove bundled npm (cross-spawn/tar findings)
+RUN cd /opt/shiny-server \
+  && PATH=/opt/shiny-server/ext/node/bin:$PATH \
+     npm install --no-save --no-audit --no-fund --ignore-scripts websocket-driver@^0.8.3 \
+  && rm -rf /opt/shiny-server/ext/node/lib/node_modules/npm \
+            /opt/shiny-server/ext/node/bin/npm /opt/shiny-server/ext/node/bin/npx
 # Shiny runs as 'shiny' user, adjust app directory permissions
 RUN userdel --force systemd-network
 RUN groupmod -g 998 shiny
