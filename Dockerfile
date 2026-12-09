@@ -46,34 +46,32 @@ RUN apt-get update -y && \
   libsqlite3-dev \
   python3-boto \
   xtail \
-  libncursesw6=6.4+20240113-1ubuntu2.2 \
-  libtinfo6=6.4+20240113-1ubuntu2.2 \
-  ncurses-base=6.4+20240113-1ubuntu2.2 \
-  ncurses-bin=6.4+20240113-1ubuntu2.2 \
-  gzip=1.12-1ubuntu3.2 \
-  libc6=2.39-0ubuntu8.12 \
-  libc-bin=2.39-0ubuntu8.12 \
-  libc-dev-bin=2.39-0ubuntu8.12 \
-  libc6-dev=2.39-0ubuntu8.12 \
-  locales=2.39-0ubuntu8.12 \
-  apt=2.8.4ubuntu0.1 \
+  libncursesw6=6.6+20260608-2 \
+  libtinfo6=6.6+20260608-2 \
+  ncurses-base=6.6+20260608-2 \
+  ncurses-bin=6.6+20260608-2 \
+  libc6=2.44-1ubuntu3 \
+  libc-bin=2.44-1ubuntu3 \
+  libc-dev-bin=2.44-1ubuntu3 \
+  libc6-dev=2.44-1ubuntu3 \
+  locales=2.44-1ubuntu3 \
+  apt=3.3.9 \
   libapt-pkg6.0t64=2.8.4ubuntu0.1 \
-  libgssapi-krb5-2=1.20.1-6ubuntu2.12 \
-  libk5crypto3=1.20.1-6ubuntu2.12 \
-  libkrb5-3=1.20.1-6ubuntu2.12 \
-  libkrb5support0=1.20.1-6ubuntu2.12 \
-  libelf1t64=0.190-1.1ubuntu0.2 \
-  libxi6=2:1.8.1-1ubuntu0.1 \
-  binutils=2.42-4ubuntu2.11 \
-  binutils-common=2.42-4ubuntu2.11 \
-  binutils-x86-64-linux-gnu=2.42-4ubuntu2.11 \
-  libbinutils=2.42-4ubuntu2.11 \
-  libctf-nobfd0=2.42-4ubuntu2.11 \
-  libctf0=2.42-4ubuntu2.11 \
-  libgprofng0=2.42-4ubuntu2.11 \
+  libgssapi-krb5-2=1.22.1-3ubuntu2.1 \
+  libk5crypto3=1.22.1-3ubuntu2.1 \
+  libkrb5-3=1.22.1-3ubuntu2.1 \
+  libkrb5support0=1.22.1-3ubuntu2.1 \
+  libelf1t64=0.197-2 \
+  libxi6=2:1.8.4-1 \
+  binutils=2.47.50.20261204-2ubuntu1 \
+  binutils-common=2.47.50.20261204-2ubuntu1 \
+  binutils-x86-64-linux-gnu=2.47.50.20261204-2ubuntu1 \
+  libbinutils=2.47.50.20261204-2ubuntu1 \
+  libctf0=2.47.50.20261204-2ubuntu1 \
+  libgprofng0=2.47.50.20261204-2ubuntu1 \
   libsframe1=2.42-4ubuntu2.11 \
-  libsasl2-2=2.1.28+dfsg1-5ubuntu3.2 \
-  libsasl2-modules-db=2.1.28+dfsg1-5ubuntu3.2
+  libsasl2-2=2.1.28+dfsg1-11ubuntu2.1 \
+  libsasl2-modules-db=2.1.28+dfsg1-11ubuntu2.1
 
 
 
