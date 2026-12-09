@@ -51,11 +51,11 @@ RUN apt-get update -y && \
   ncurses-base=6.4+20240113-1ubuntu2.2 \
   ncurses-bin=6.4+20240113-1ubuntu2.2 \
   gzip=1.12-1ubuntu3.2 \
-  libc6=2.39-0ubuntu8.12 \
-  libc-bin=2.39-0ubuntu8.12 \
-  libc-dev-bin=2.39-0ubuntu8.12 \
-  libc6-dev=2.39-0ubuntu8.12 \
-  locales=2.39-0ubuntu8.12 \
+  libc6=2.39-0ubuntu8.13 \
+  libc-bin=2.39-0ubuntu8.13 \
+  libc-dev-bin=2.39-0ubuntu8.13 \
+  libc6-dev=2.39-0ubuntu8.13 \
+  locales=2.39-0ubuntu8.13 \
   apt=2.8.4ubuntu0.1 \
   libapt-pkg6.0t64=2.8.4ubuntu0.1 \
   libgssapi-krb5-2=1.20.1-6ubuntu2.12 \
