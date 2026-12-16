@@ -2,57 +2,41 @@
 # https://github.com/anchore/grype#configuration
 
 ignore:
+  # Shiny Server bundled Node.js dependency findings
+  - vulnerability: GHSA-2w6w-674q-4c4q
+    reason: "Bundled in Shiny Server node_modules; no newer Shiny Server release currently available."
+  - vulnerability: GHSA-rhx6-c78j-4q9w
+    reason: "Bundled in Shiny Server node_modules; temporary exception pending upstream update."
+  - vulnerability: GHSA-rf6f-7fwh-wjgh
+    reason: "Bundled in Shiny Server node_modules; temporary exception pending upstream update."
+  - vulnerability: GHSA-xhpv-hc6g-r9c6
+    reason: "Bundled in Shiny Server node_modules; temporary exception pending upstream update."
+  - vulnerability: GHSA-3mfm-83xf-c92r
+    reason: "Bundled in Shiny Server node_modules; temporary exception pending upstream update."
+  - vulnerability: GHSA-qpx9-hpmf-5gmw
+    reason: "Bundled in Shiny Server node_modules; temporary exception pending upstream update."
+  - vulnerability: GHSA-25h7-pfq9-p65f
+    reason: "Bundled in Shiny Server node_modules; temporary exception pending upstream update."
+  - vulnerability: GHSA-9cx6-37pm-9jff
+    reason: "Bundled in Shiny Server node_modules; temporary exception pending upstream update."
+  - vulnerability: GHSA-37ch-88jc-xwx2
+    reason: "Bundled in Shiny Server node_modules; temporary exception pending upstream update."
+  - vulnerability: GHSA-xjpj-3mr7-gcpf
+    reason: "Bundled in Shiny Server node_modules; temporary exception pending upstream update."
+  - vulnerability: GHSA-w5hq-g745-h8pq
+    reason: "Bundled in Shiny Server node_modules; temporary exception pending upstream update."
+  - vulnerability: GHSA-mwp4-54f8-5fhr
+    reason: "Bundled in Shiny Server/npm dependency tree (ip-address 9.0.5); temporary exception pending upstream update to >=10.3.1."
+  # 2026-10 Shiny Server runtime npm findings (on the request path — patch preferred)
+  - vulnerability: GHSA-jqcg-44mw-7w3h
+    reason: "Critical in Shiny Server runtime dependency proxy-addr 2.0.7 (/opt/shiny-server/node_modules/proxy-addr); fixed in 2.0.8. Runtime-reachable; short-lived exception while override patch is validated. Expiry: <date>."
+  - vulnerability: GHSA-vc2v-76pw-4v95
+    reason: "High in Shiny Server runtime dependency compression 1.7.4 (/opt/shiny-server/node_modules/compression); fixed in 1.8.2. Runtime-reachable; short-lived exception while override patch is validated. Expiry: <date>."
+  - vulnerability: GHSA-8r5x-fm3f-whwj
+    reason: "Critical in Shiny Server runtime dependency handlebars 4.7.8 (/opt/shiny-server/node_modules/handlebars); fixed in 4.7.10. Runtime-reachable; short-lived exception while override patch is validated. Expiry: <date>."
+  - vulnerability: GHSA-p8wg-vrv2-v86f
+    reason: "Critical in Shiny Server runtime dependency handlebars 4.7.8 (/opt/shiny-server/node_modules/handlebars); fixed in 4.7.10. Runtime-reachable; short-lived exception while override patch is validated. Expiry: <date>."
   - vulnerability: GHSA-27r3-jxmh-p828
     reason: "A high vulnerability in npm package: body-parser, version 1.20.3 was found in image 1025192ec18df0b1c6c4f1c1fcbdf32f675abfcc at: /opt/shiny-server/node_modules/body-parser/package.json"
-
   - vulnerability: CVE-2026-102010
     reason: "High in Ubuntu GCC toolchain/runtime packages (gcc-13, gcc-14-base, libstdc++6, etc.) inherited from the base image; fixed in 13.3.0-6ubuntu2~24.04.2 / 14.2.0-4ubuntu2~24.04.2. Temporary exception pending base image update."
-
-  # 2026-12 Shiny Server bundled npm findings (Scheduled Container Scan #396) — suppressed pending testing of patch
-  - vulnerability: GHSA-ghv9-86vm-4v8m
-    reason: "Critical in bundled npm cross-spawn 7.0.3 (/opt/shiny-server/ext/node/lib/node_modules/npm/node_modules/cross-spawn); fixed in 7.1.0. npm's internal tooling dependency, not invoked by Shiny Server or app code at runtime. Temporary exception pending testing of removing bundled npm."
-
-  - vulnerability: GHSA-v36f-rjg3-3v46
-    reason: "Critical in Shiny Server runtime dependency websocket-driver 0.7.4 (/opt/shiny-server/node_modules/websocket-driver); fixed in 0.8.0. Runtime-reachable; short-lived exception while override to 0.8.x is tested."
-
-  - vulnerability: GHSA-c4gv-fww2-jp3r
-    reason: "High in Shiny Server runtime dependency websocket-driver 0.7.4 (/opt/shiny-server/node_modules/websocket-driver); fixed in 0.8.0. Runtime-reachable; short-lived exception while override to 0.8.x is tested."
-
-  - vulnerability: GHSA-v674-7268-hvqh
-    reason: "High in Shiny Server runtime dependency websocket-driver 0.7.4 (/opt/shiny-server/node_modules/websocket-driver); fixed in 0.8.1. Runtime-reachable; short-lived exception while override to 0.8.x is tested."
-
-  - vulnerability: GHSA-9g4r-f5gq-qjrr
-    reason: "High in Shiny Server runtime dependency websocket-driver 0.7.4 (/opt/shiny-server/node_modules/websocket-driver); fixed in 0.8.0. Runtime-reachable; short-lived exception while override to 0.8.x is tested."
-
-  - vulnerability: GHSA-7487-9gcw-9w8w
-    reason: "High in Shiny Server runtime dependency websocket-driver 0.7.4 (/opt/shiny-server/node_modules/websocket-driver); fixed in 0.8.1. Runtime-reachable; short-lived exception while override to 0.8.x is tested."
-
-  - vulnerability: GHSA-mpg7-vg3p-wc3m
-    reason: "High in bundled npm tar 6.2.1 (/opt/shiny-server/ext/node/lib/node_modules/npm/node_modules/tar); fixed in 8.0.0. npm's internal tooling dependency, not invoked by Shiny Server or app code at runtime. Temporary exception pending testing of removing bundled npm."
-
-  - vulnerability: GHSA-gvrf-jx37-rjv5
-    reason: "High in bundled npm tar 6.2.1 (/opt/shiny-server/ext/node/lib/node_modules/npm/node_modules/tar); fixed in 8.0.0. npm's internal tooling dependency, not invoked by Shiny Server or app code at runtime. Temporary exception pending testing of removing bundled npm."
-
-  - vulnerability: GHSA-hqgx-p3r3-2cfg
-    reason: "High in bundled npm tar 6.2.1 (/opt/shiny-server/ext/node/lib/node_modules/npm/node_modules/tar); fixed in 8.0.0. npm's internal tooling dependency, not invoked by Shiny Server or app code at runtime. Temporary exception pending testing of removing bundled npm."
-
-  - vulnerability: GHSA-mhqm-9wj8-w7r4
-    reason: "High in bundled npm tar 6.2.1 (/opt/shiny-server/ext/node/lib/node_modules/npm/node_modules/tar); fixed in 8.0.0. npm's internal tooling dependency, not invoked by Shiny Server or app code at runtime. Temporary exception pending testing of removing bundled npm."
-
-  - vulnerability: GHSA-7c32-79xj-j3jp
-    reason: "High in bundled npm tar 6.2.1 (/opt/shiny-server/ext/node/lib/node_modules/npm/node_modules/tar); fixed in 8.0.2. npm's internal tooling dependency, not invoked by Shiny Server or app code at runtime. Temporary exception pending testing of removing bundled npm."
-
-  - vulnerability: GHSA-wpwg-r92p-fjjh
-    reason: "High in bundled npm tar 6.2.1 (/opt/shiny-server/ext/node/lib/node_modules/npm/node_modules/tar); fixed in 8.0.0. npm's internal tooling dependency, not invoked by Shiny Server or app code at runtime. Temporary exception pending testing of removing bundled npm."
-
-  - vulnerability: GHSA-qv2w-fc3h-pm27
-    reason: "High in bundled npm tar 6.2.1 (/opt/shiny-server/ext/node/lib/node_modules/npm/node_modules/tar); fixed in 8.0.0. npm's internal tooling dependency, not invoked by Shiny Server or app code at runtime. Temporary exception pending testing of removing bundled npm."
-
-  - vulnerability: GHSA-9hmx-4f52-v64x
-    reason: "High in bundled npm tar 6.2.1 (/opt/shiny-server/ext/node/lib/node_modules/npm/node_modules/tar); fixed in 8.0.0. npm's internal tooling dependency, not invoked by Shiny Server or app code at runtime. Temporary exception pending testing of removing bundled npm."
-
-  - vulnerability: GHSA-xm6h-2993-3ch9
-    reason: "High in bundled npm tar 6.2.1 (/opt/shiny-server/ext/node/lib/node_modules/npm/node_modules/tar); fixed in 8.0.0. npm's internal tooling dependency, not invoked by Shiny Server or app code at runtime. Temporary exception pending testing of removing bundled npm."
-
-  - vulnerability: GHSA-ffhw-4r4q-5cwv
-    reason: "High in bundled npm tar 6.2.1 (/opt/shiny-server/ext/node/lib/node_modules/npm/node_modules/tar); fixed in 8.0.0. npm's internal tooling dependency, not invoked by Shiny Server or app code at runtime. Temporary exception pending testing of removing bundled npm."
