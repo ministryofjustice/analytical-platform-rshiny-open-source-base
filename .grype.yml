@@ -38,5 +38,3 @@ ignore:
     reason: "Critical in Shiny Server runtime dependency handlebars 4.7.8 (/opt/shiny-server/node_modules/handlebars); fixed in 4.7.10. Runtime-reachable; short-lived exception while override patch is validated. Expiry: <date>."
   - vulnerability: GHSA-27r3-jxmh-p828
     reason: "A high vulnerability in npm package: body-parser, version 1.20.3 was found in image 1025192ec18df0b1c6c4f1c1fcbdf32f675abfcc at: /opt/shiny-server/node_modules/body-parser/package.json"
-  - vulnerability: CVE-2026-102010
-    reason: "High in Ubuntu GCC toolchain/runtime packages (gcc-13, gcc-14-base, libstdc++6, etc.) inherited from the base image; fixed in 13.3.0-6ubuntu2~24.04.2 / 14.2.0-4ubuntu2~24.04.2. Temporary exception pending base image update."
