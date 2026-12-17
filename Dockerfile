@@ -1,6 +1,5 @@
 # checkov:skip=CKV_DOCKER_2:Healthcheck instructions have not been added to container images
 # checkov:skip=CKV_DOCKER_3:"Ensure that a user for the container has been created"
-
 # hadolint global ignore=DL3008
 
 FROM docker.io/rocker/r-ver:4.6.1@sha256:780bc87219250a6dfffef6c812999731986fd94d8d5f7e572d1157c923d1b4bb
@@ -47,60 +46,34 @@ RUN apt-get update -y && \
   libsqlite3-dev \
   python3-boto \
   xtail \
-  libncursesw6=6.6+20260608-2 \
-  libtinfo6=6.6+20260608-2 \
-  ncurses-base=6.6+20260608-2 \
-  ncurses-bin=6.6+20260608-2 \
-  gzip=1.14-1ubuntu1 \
-  libc6=2.44-1ubuntu3 \
-  libc-bin=2.44-1ubuntu3 \
-  libc-dev-bin=2.44-1ubuntu3 \
-  libc6-dev=2.44-1ubuntu3 \
-  locales=2.44-1ubuntu3 \
-  apt=3.3.9 \
+  libncursesw6=6.4+20240113-1ubuntu2.2 \
+  libtinfo6=6.4+20240113-1ubuntu2.2 \
+  ncurses-base=6.4+20240113-1ubuntu2.2 \
+  ncurses-bin=6.4+20240113-1ubuntu2.2 \
+  gzip=1.12-1ubuntu3.2 \
+  libc6=2.39-0ubuntu8.13 \
+  libc-bin=2.39-0ubuntu8.13 \
+  libc-dev-bin=2.39-0ubuntu8.13 \
+  libc6-dev=2.39-0ubuntu8.13 \
+  locales=2.39-0ubuntu8.13 \
+  apt=2.8.4ubuntu0.1 \
   libapt-pkg6.0t64=2.8.4ubuntu0.1 \
-  libgssapi-krb5-2=1.22.1-3ubuntu2.1 \
-  libk5crypto3=1.22.1-3ubuntu2.1 \
-  libkrb5-3=1.22.1-3ubuntu2.1 \
-  libkrb5support0=1.22.1-3ubuntu2.1 \
-  libelf1t64=0.197-2 \
-  libxi6=2:1.8.4-1 \
-  binutils=2.47.50.20261204-2ubuntu1 \
-  binutils-common=2.47.50.20261204-2ubuntu1 \
-  binutils-x86-64-linux-gnu=2.47.50.20261204-2ubuntu1 \
-  libbinutils=2.47.50.20261204-2ubuntu1 \
-  libctf-nobfd0=2.47.50.20261204-2ubuntu1 \
-  libctf0=2.47.50.20261204-2ubuntu1 \
-  libgprofng0=2.47.50.20261204-2ubuntu1 \
+  libgssapi-krb5-2=1.20.1-6ubuntu2.12 \
+  libk5crypto3=1.20.1-6ubuntu2.12 \
+  libkrb5-3=1.20.1-6ubuntu2.12 \
+  libkrb5support0=1.20.1-6ubuntu2.12 \
+  libelf1t64=0.190-1.1ubuntu0.2 \
+  libxi6=2:1.8.1-1ubuntu0.1 \
+  binutils=2.42-4ubuntu2.11 \
+  binutils-common=2.42-4ubuntu2.11 \
+  binutils-x86-64-linux-gnu=2.42-4ubuntu2.11 \
+  libbinutils=2.42-4ubuntu2.11 \
+  libctf-nobfd0=2.42-4ubuntu2.11 \
+  libctf0=2.42-4ubuntu2.11 \
+  libgprofng0=2.42-4ubuntu2.11 \
   libsframe1=2.42-4ubuntu2.12 \
-  libsasl2-2=2.1.28+dfsg1-11ubuntu2.1 \
-  libsasl2-modules-db=2.1.28+dfsg1-11ubuntu2.1 \
-  cpp-13=13.3.0-6ubuntu2~24.04.2 \
-  cpp-13-x86-64-linux-gnu=13.3.0-6ubuntu2~24.04.2 \
-  g++-13=13.3.0-6ubuntu2~24.04.2 \
-  g++-13-x86-64-linux-gnu=13.3.0-6ubuntu2~24.04.2 \
-  gcc-13=13.3.0-6ubuntu2~24.04.2 \
-  gcc-13-base=13.3.0-6ubuntu2~24.04.2 \
-  gcc-13-x86-64-linux-gnu=13.3.0-6ubuntu2~24.04.2 \
-  gfortran-13=13.3.0-6ubuntu2~24.04.2 \
-  gfortran-13-x86-64-linux-gnu=13.3.0-6ubuntu2~24.04.2 \
-  libgcc-13-dev=13.3.0-6ubuntu2~24.04.2 \
-  libgfortran-13-dev=13.3.0-6ubuntu2~24.04.2 \
-  libstdc++-13-dev=13.3.0-6ubuntu2~24.04.2 \
-  gcc-14-base=14.2.0-4ubuntu2~24.04.2 \
-  libasan8=14.2.0-4ubuntu2~24.04.2 \
-  libatomic1=14.2.0-4ubuntu2~24.04.2 \
-  libcc1-0=14.2.0-4ubuntu2~24.04.2 \
-  libgcc-s1=14.2.0-4ubuntu2~24.04.2 \
-  libgfortran5=14.2.0-4ubuntu2~24.04.2 \
-  libgomp1=14.2.0-4ubuntu2~24.04.2 \
-  libhwasan0=14.2.0-4ubuntu2~24.04.2 \
-  libitm1=14.2.0-4ubuntu2~24.04.2 \
-  liblsan0=14.2.0-4ubuntu2~24.04.2 \
-  libquadmath0=14.2.0-4ubuntu2~24.04.2 \
-  libstdc++6=14.2.0-4ubuntu2~24.04.2 \
-  libtsan2=14.2.0-4ubuntu2~24.04.2 \
-  libubsan1=14.2.0-4ubuntu2~24.04.2
+  libsasl2-2=2.1.28+dfsg1-5ubuntu3.2 \
+  libsasl2-modules-db=2.1.28+dfsg1-5ubuntu3.2
 
 
 
