@@ -63,7 +63,7 @@ RUN apt-get update -y && \
   libkrb5-3=1.20.1-6ubuntu2.12 \
   libkrb5support0=1.20.1-6ubuntu2.12 \
   libelf1t64=0.190-1.1ubuntu0.2 \
-  libxi6=2:1.8.1-1ubuntu0.1 \
+  libxi6=2:1.8.1-1ubuntu0.2 \
   binutils=2.42-4ubuntu2.12 \
   binutils-common=2.42-4ubuntu2.12 \
   binutils-x86-64-linux-gnu=2.42-4ubuntu2.12 \
