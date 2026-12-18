@@ -46,23 +46,23 @@ RUN apt-get update -y && \
   libsqlite3-dev \
   python3-boto \
   xtail \
-  libncursesw6=6.4+20240113-1ubuntu2.2 \
-  libtinfo6=6.4+20240113-1ubuntu2.2 \
-  ncurses-base=6.4+20240113-1ubuntu2.2 \
-  ncurses-bin=6.4+20240113-1ubuntu2.2 \
-  gzip=1.12-1ubuntu3.2 \
-  libc6=2.39-0ubuntu8.13 \
-  libc-bin=2.39-0ubuntu8.13 \
-  libc-dev-bin=2.39-0ubuntu8.13 \
-  libc6-dev=2.39-0ubuntu8.13 \
-  locales=2.39-0ubuntu8.13 \
-  apt=2.8.4ubuntu0.1 \
+  libncursesw6=6.6+20260608-2 \
+  libtinfo6=6.6+20260608-2 \
+  ncurses-base=6.6+20260608-2 \
+  ncurses-bin=6.6+20260608-2 \
+  gzip=1.14-1ubuntu1 \
+  libc6=2.44-1ubuntu3 \
+  libc-bin=2.44-1ubuntu3 \
+  libc-dev-bin=2.44-1ubuntu3 \
+  libc6-dev=2.44-1ubuntu3 \
+  locales=2.44-1ubuntu3 \
+  apt=3.3.9 \
   libapt-pkg6.0t64=2.8.4ubuntu0.1 \
-  libgssapi-krb5-2=1.20.1-6ubuntu2.12 \
-  libk5crypto3=1.20.1-6ubuntu2.12 \
-  libkrb5-3=1.20.1-6ubuntu2.12 \
-  libkrb5support0=1.20.1-6ubuntu2.12 \
-  libelf1t64=0.190-1.1ubuntu0.2 \
+  libgssapi-krb5-2=1.22.1-3ubuntu2.1 \
+  libk5crypto3=1.22.1-3ubuntu2.1 \
+  libkrb5-3=1.22.1-3ubuntu2.1 \
+  libkrb5support0=1.22.1-3ubuntu2.1 \
+  libelf1t64=0.197-2 \
   libxi6=2:1.8.1-1ubuntu0.1 \
   binutils=2.42-4ubuntu2.11 \
   binutils-common=2.42-4ubuntu2.11 \
@@ -72,8 +72,8 @@ RUN apt-get update -y && \
   libctf0=2.42-4ubuntu2.11 \
   libgprofng0=2.42-4ubuntu2.11 \
   libsframe1=2.42-4ubuntu2.12 \
-  libsasl2-2=2.1.28+dfsg1-5ubuntu3.2 \
-  libsasl2-modules-db=2.1.28+dfsg1-5ubuntu3.2
+  libsasl2-2=2.1.28+dfsg1-11ubuntu2.1 \
+  libsasl2-modules-db=2.1.28+dfsg1-11ubuntu2.1
 
 
 
