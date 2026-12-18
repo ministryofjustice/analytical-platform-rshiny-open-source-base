@@ -73,7 +73,9 @@ RUN apt-get update -y && \
   libgprofng0=2.42-4ubuntu2.12 \
   libsframe1=2.42-4ubuntu2.12 \
   libsasl2-2=2.1.28+dfsg1-5ubuntu3.2 \
-  libsasl2-modules-db=2.1.28+dfsg1-5ubuntu3.2
+  libsasl2-modules-db=2.1.28+dfsg1-5ubuntu3.2 \
+  login=1:4.13+dfsg1-4ubuntu3.4 \
+  passwd=1:4.13+dfsg1-4ubuntu3.4
 
 
 
