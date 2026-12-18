@@ -63,17 +63,19 @@ RUN apt-get update -y && \
   libkrb5-3=1.20.1-6ubuntu2.12 \
   libkrb5support0=1.20.1-6ubuntu2.12 \
   libelf1t64=0.190-1.1ubuntu0.2 \
-  libxi6=2:1.8.1-1ubuntu0.1 \
-  binutils=2.42-4ubuntu2.11 \
-  binutils-common=2.42-4ubuntu2.11 \
-  binutils-x86-64-linux-gnu=2.42-4ubuntu2.11 \
-  libbinutils=2.42-4ubuntu2.11 \
-  libctf-nobfd0=2.42-4ubuntu2.11 \
-  libctf0=2.42-4ubuntu2.11 \
-  libgprofng0=2.42-4ubuntu2.11 \
+  libxi6=2:1.8.1-1ubuntu0.2 \
+  binutils=2.42-4ubuntu2.12 \
+  binutils-common=2.42-4ubuntu2.12 \
+  binutils-x86-64-linux-gnu=2.42-4ubuntu2.12 \
+  libbinutils=2.42-4ubuntu2.12 \
+  libctf-nobfd0=2.42-4ubuntu2.12 \
+  libctf0=2.42-4ubuntu2.12 \
+  libgprofng0=2.42-4ubuntu2.12 \
   libsframe1=2.42-4ubuntu2.12 \
   libsasl2-2=2.1.28+dfsg1-5ubuntu3.2 \
-  libsasl2-modules-db=2.1.28+dfsg1-5ubuntu3.2
+  libsasl2-modules-db=2.1.28+dfsg1-5ubuntu3.2 \
+  login=1:4.13+dfsg1-4ubuntu3.4 \
+  passwd=1:4.13+dfsg1-4ubuntu3.4
 
 
 
