@@ -58,10 +58,10 @@ RUN apt-get update -y && \
   locales=2.39-0ubuntu8.13 \
   apt=2.8.4ubuntu0.1 \
   libapt-pkg6.0t64=2.8.4ubuntu0.1 \
-  libgssapi-krb5-2=1.20.1-6ubuntu2.12 \
-  libk5crypto3=1.20.1-6ubuntu2.12 \
-  libkrb5-3=1.20.1-6ubuntu2.12 \
-  libkrb5support0=1.20.1-6ubuntu2.12 \
+  libgssapi-krb5-2=1.20.1-6ubuntu2.13 \
+  libk5crypto3=1.20.1-6ubuntu2.13 \
+  libkrb5-3=1.20.1-6ubuntu2.13 \
+  libkrb5support0=1.20.1-6ubuntu2.13 \
   libelf1t64=0.190-1.1ubuntu0.2 \
   libxi6=2:1.8.1-1ubuntu0.2 \
   binutils=2.42-4ubuntu2.12 \
